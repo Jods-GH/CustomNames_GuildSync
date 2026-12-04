@@ -1,4 +1,4 @@
-## Interface: 120107, 16001, 50504, 38002, 20506, 11509
+## Interface: 120107, 120200, 16001, 50504, 38002, 20506, 11509
 ## Title: CustomNames_GuildSync
 ## Version: @project-version@
 ## Notes: Shares your characters with your guild and links the characters of your guildmates to their accounts in CustomNames
